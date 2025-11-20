@@ -201,3 +201,24 @@ a {
     }
 
 }
+/* dynamic classes*/
+
+input.error {
+    border: 2px solid var(--red-400) !important;
+    transition: all 0.2s ease-in-out;
+    margin-bottom: 10px;
+}
+input.correct {
+    border: 2px solid var(--green-400);
+}
+.message {
+    display: none;
+}
+.message.active {
+    transition: all 0.2s ease-in-out;
+    display: block;
+    color: var(--red-400);
+    font-size: 12px;
+    margin-top: -10px;
+    margin-bottom: 10px;
+}
